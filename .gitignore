@@ -1,0 +1,40 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Network capture files
+*.pcap
+*.pcapng
+*.cap
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Preserve project data directories
+!data/captures/.gitkeep
+!data/reports/.gitkeep
